@@ -66,7 +66,7 @@ RUN dnf -y --disableplugin=subscription-manager update \
       ansible-runner==1.3.4 \
       ansible-runner-http==1.0.0 \
       'openshift~=0.10.0' \
-      'ansible~=2.9' \
+      'ansible==2.9.6' \
       jmespath \
  && dnf -y --disableplugin=subscription-manager remove \
       gcc libffi-devel openssl-devel python36-devel \
